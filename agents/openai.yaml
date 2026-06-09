@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Short Video"
+  short_description: "Turn WeChat articles into short video scripts"
+  default_prompt: "Convert this WeChat article into a short-form video voiceover script for  ”∆µ∫≈ and Douyin, with hook, narration, subtitles, shot prompts, and title options."
